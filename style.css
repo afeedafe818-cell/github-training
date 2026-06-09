@@ -6,6 +6,16 @@ body{
 h1 {
     position: absolute;
     left: 50%;
-    top:30%;
+    top:45%;
     transform: translate(-50%, -50%);
+}
+
+p{
+
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
 }

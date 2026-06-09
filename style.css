@@ -1,11 +1,11 @@
-h1:hover{
-    color: brown;
-   height: auto;
-}
 body{
-    background-color:ivory;
+    background-color: white;
+    transition: background-color 2s;
 }
-h1{
-    background-color: black;
 
+h1 {
+    position: absolute;
+    left: 50%;
+    top:30%;
+    transform: translate(-50%, -50%);
 }
